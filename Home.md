@@ -3,4 +3,4 @@
 Esto solo es para pruebas de github
 
 ### Instalación
-[Instalacíon](Instalacion)
+[Instalacíon](Instalaciones)
